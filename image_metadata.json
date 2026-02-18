@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "enc_filename": "enc_20251210101734_WhatsApp Image 2025-11-24 at 20.04.20.png",
+    "key_cid": "QmXdL1JGuX7NKHPmV2p218JULoeTrWKx2kTZmva4ABft2V",
+    "original_name": "WhatsApp Image 2025-11-24 at 20.04.20.jpeg",
+    "created_at": "2025-12-10T10:17:43.073828Z",
+    "last_decrypted_at": "2025-12-10T10:18:31.741377Z"
+  },
+  {
+    "id": 2,
+    "enc_filename": "enc_20251210102026_0a0f49821fd27be2068bf948bf89030c.png",
+    "key_cid": "QmWdstBfUEaimz78rZent9wePFoac9hMzGavaWB9JaW7BM",
+    "original_name": "0a0f49821fd27be2068bf948bf89030c.jpg",
+    "created_at": "2025-12-10T10:20:37.709862Z",
+    "last_decrypted_at": "2025-12-10T10:21:08.253491Z"
+  },
+  {
+    "id": 3,
+    "enc_filename": "enc_20251226173452_Screenshot 2025-09-02 233301.png",
+    "key_cid": "QmPgDCdPf5VpHia268bpvNB4ULKn6rJemoGUwBDbKmwyAv",
+    "original_name": "Screenshot 2025-09-02 233301.png",
+    "created_at": "2025-12-26T17:34:57.583578Z",
+    "last_decrypted_at": "2025-12-26T17:35:13.955317Z"
+  }
+]
